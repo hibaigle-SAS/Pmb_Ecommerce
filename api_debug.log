@@ -1,0 +1,47 @@
+{
+  "status": "REJECTED",
+  "messageID": "514580",
+  "description": "Missing to parameter."
+}
+Erreur API: Array
+(
+    [status] => REJECTED
+    [messageID] => 514580
+    [description] => Missing to parameter.
+)
+API Response: {
+  "status": "REJECTED",
+  "messageID": "260109",
+  "description": "Missing to parameter."
+}
+
+Erreur API: Array
+(
+    [status] => REJECTED
+    [messageID] => 260109
+    [description] => Missing to parameter.
+)
+API Response: {
+  "status": "REJECTED",
+  "messageID": "623852",
+  "description": "Missing to parameter."
+}
+
+Erreur API: Array
+(
+    [status] => REJECTED
+    [messageID] => 623852
+    [description] => Missing to parameter.
+)
+API Response: {
+  "status": "REJECTED",
+  "messageID": "109239",
+  "description": "Missing to parameter."
+}
+
+Erreur API: Array
+(
+    [status] => REJECTED
+    [messageID] => 109239
+    [description] => Missing to parameter.
+)

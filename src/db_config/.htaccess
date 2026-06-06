@@ -1,0 +1,5 @@
+RewriteEngine On
+AuthName "Restricted content"
+AuthUserFile .htpasswd
+AuthType Basic
+require valid-user

@@ -1,0 +1,22 @@
+# enable apache rewrite  engine
+RewriteEngine On
+RewriteRule . index.php   
+#DirectoryIndex index.php
+# set your rewrite base
+# Edit this in your init  method  too if you script lives in the subfolder
+#RewriteBase /
+#push every request to the index.php file
+#RewriteRule^(.*)$ index.php [QSA]
+#RewriteRule^$ index.php [L]
+# Redirect from http to https
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+# Header always set Content-Security-Policy "upgrade-insecure-requests;"
+<ifModule mod_headers.c>
+#  Header set Access-Control-Allow-Origin "*"
+#  Header set Access-Control-Allow-Headers: Accept, Authorization
+#  Header set Access-Control-Allow-Methods: GET, POST, OPTIONS, PUT, DELETE
+# # Deliver the folder  or file  directory  if it exists on the server
+#  RewriteCond %{REQUEST_FILENAME} !-f
+#  RewriteCond %{REQUEST_FILENAME} !-d
+</ifModule>
